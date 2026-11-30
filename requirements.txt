@@ -1,0 +1,7 @@
+﻿qiskit==2.6.2
+qiskit-machine-learning==0.9.1
+qiskit-aer==0.18.4
+torch  # CUDA build: pip install torch --index-url https://download.pytorch.org/whl/cu130
+scipy
+matplotlib
+pytest
